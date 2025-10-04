@@ -1,0 +1,3 @@
+Semana 14: Aprendi como usar parametros y valores de retorno en funciones.
+Semana 15: Trabaje con colecciones como listas y conjuntos para organizar datos.
+Semana 16: Ahora puedo leer y escribir archivos de texto linea por linea en Java.
